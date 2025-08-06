@@ -1,10 +1,16 @@
-import React from 'react'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+import UserLayout from "./components/Layout/UserLayout";
 const App = () => {
   return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <BrowserRouter>
+    <Routes>
+    <Route path="/" element={<UserLayout />}>
+    <Route index element={<div>Home Page</div>} />
+  </Route>
+    <Route>{/* Admin Layout */}</Route>
+    </Routes>
+    </BrowserRouter>
   )
 }
 
