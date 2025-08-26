@@ -3,7 +3,7 @@ import Navbar from "./Navbar";
 
 const Header = () => {
   return (
-    <div>
+    <div className="border-b border-gray-200">
       {/* Topbar */}
       <Topbar/>
       {/* Navbar */}
